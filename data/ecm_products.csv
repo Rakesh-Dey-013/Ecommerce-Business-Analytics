@@ -1,0 +1,251 @@
+product_id,category,product_name,list_price,seller_city,launched_on
+501,Beauty,Classic Beauty item 1,615,Delhi,2023-06-22
+502,Home & Kitchen,Plus Home & Kitchen item 2,935,Pune,2024-07-28
+503,Fashion,Classic Fashion item 3,2264,Chennai,2023-03-25
+504,Fashion,Classic Fashion item 4,1672,Kolkata,2025-02-28
+505,Home & Kitchen,Essential Home & Kitchen item 5,2085,Delhi,2022-08-11
+506,Grocery,Everyday Grocery item 6,335,Ahmedabad,2022-07-05
+507,Electronics,Plus Electronics item 7,15270,Mumbai,2023-02-25
+508,Books,Essential Books item 8,422,Mumbai,2024-12-06
+509,Fashion,Prime Fashion item 9,1558,Kolkata,2023-07-21
+510,Electronics,Essential Electronics item 10,4017,Mumbai,2025-02-15
+511,Grocery,Lite Grocery item 11,175,Mumbai,2024-03-13
+512,Sports,Essential Sports item 12,1494,Delhi,2023-03-17
+513,Home & Kitchen,Essential Home & Kitchen item 13,777,Bengaluru,2023-06-15
+514,Electronics,Prime Electronics item 14,4325,Bengaluru,2023-02-08
+515,Beauty,Plus Beauty item 15,277,Ahmedabad,2025-10-10
+516,Beauty,Prime Beauty item 16,485,Bengaluru,2023-10-28
+517,Fashion,Essential Fashion item 17,917,Kolkata,2025-08-13
+518,Sports,Everyday Sports item 18,1289,Chennai,2024-10-12
+519,Grocery,Prime Grocery item 19,198,Kolkata,2025-06-22
+520,Home & Kitchen,Classic Home & Kitchen item 20,1957,Pune,2025-06-19
+521,Sports,Essential Sports item 21,2811,Mumbai,2025-05-10
+522,Grocery,Lite Grocery item 22,380,Bengaluru,2022-11-11
+523,Home & Kitchen,Pro Home & Kitchen item 23,3193,Mumbai,2025-10-08
+524,Electronics,Plus Electronics item 24,11985,Chennai,2025-01-26
+525,Grocery,Lite Grocery item 25,555,Delhi,2025-02-18
+526,Home & Kitchen,Prime Home & Kitchen item 26,2433,Kolkata,2022-12-16
+527,Fashion,Everyday Fashion item 27,2251,Bengaluru,2022-07-10
+528,Fashion,Prime Fashion item 28,892,Hyderabad,2024-08-20
+529,Fashion,Lite Fashion item 29,723,Chennai,2025-10-29
+530,Toys,Essential Toys item 30,485,Hyderabad,2023-04-23
+531,Sports,Essential Sports item 31,870,Kolkata,2022-12-22
+532,Grocery,Classic Grocery item 32,226,Pune,2024-01-24
+533,Fashion,Classic Fashion item 33,262,Hyderabad,2025-01-13
+534,Home & Kitchen,Essential Home & Kitchen item 34,1597,Pune,2024-08-20
+535,Books,Pro Books item 35,852,Ahmedabad,2025-09-03
+536,Fashion,Classic Fashion item 36,1533,Delhi,2022-10-28
+537,Beauty,Plus Beauty item 37,547,Hyderabad,2024-05-25
+538,Beauty,Plus Beauty item 38,333,Bengaluru,2025-08-01
+539,Fashion,Essential Fashion item 39,1154,Hyderabad,2024-11-24
+540,Electronics,Classic Electronics item 40,16838,Chennai,2025-01-10
+541,Fashion,Plus Fashion item 41,1380,Bengaluru,2023-03-04
+542,Fashion,Lite Fashion item 42,436,Delhi,2022-06-06
+543,Fashion,Plus Fashion item 43,736,Ahmedabad,2023-01-24
+544,Sports,Classic Sports item 44,1904,Delhi,2025-03-04
+545,Fashion,Pro Fashion item 45,637,Delhi,2023-01-01
+546,Books,Prime Books item 46,719,Chennai,2024-02-29
+547,Electronics,Plus Electronics item 47,9964,Hyderabad,2022-07-29
+548,Electronics,Classic Electronics item 48,7435,Mumbai,2025-04-16
+549,Toys,Prime Toys item 49,745,Ahmedabad,2024-04-01
+550,Beauty,Essential Beauty item 50,329,Pune,2025-10-06
+551,Books,Classic Books item 51,384,Pune,2022-10-07
+552,Fashion,Essential Fashion item 52,514,Bengaluru,2023-03-23
+553,Toys,Pro Toys item 53,972,Kolkata,2023-03-20
+554,Fashion,Prime Fashion item 54,1218,Mumbai,2025-10-09
+555,Sports,Plus Sports item 55,1418,Kolkata,2025-05-27
+556,Fashion,Plus Fashion item 56,1252,Chennai,2023-08-30
+557,Fashion,Pro Fashion item 57,1511,Mumbai,2024-01-23
+558,Grocery,Prime Grocery item 58,89,Kolkata,2023-10-25
+559,Fashion,Pro Fashion item 59,1183,Bengaluru,2022-08-16
+560,Home & Kitchen,Everyday Home & Kitchen item 60,2700,Chennai,2025-01-24
+561,Electronics,Everyday Electronics item 61,10664,Delhi,2023-11-20
+562,Books,Plus Books item 62,242,Delhi,2022-08-14
+563,Books,Plus Books item 63,295,Kolkata,2023-02-16
+564,Fashion,Prime Fashion item 64,757,Ahmedabad,2025-11-14
+565,Fashion,Prime Fashion item 65,683,Delhi,2023-06-15
+566,Beauty,Everyday Beauty item 66,549,Delhi,2024-09-18
+567,Home & Kitchen,Pro Home & Kitchen item 67,1765,Hyderabad,2025-06-07
+568,Grocery,Prime Grocery item 68,191,Delhi,2022-12-07
+569,Home & Kitchen,Everyday Home & Kitchen item 69,1364,Chennai,2024-07-05
+570,Grocery,Lite Grocery item 70,157,Kolkata,2024-11-14
+571,Electronics,Everyday Electronics item 71,5608,Bengaluru,2025-04-22
+572,Electronics,Pro Electronics item 72,2826,Delhi,2024-04-03
+573,Books,Prime Books item 73,417,Bengaluru,2025-07-15
+574,Electronics,Lite Electronics item 74,7814,Mumbai,2025-12-29
+575,Fashion,Prime Fashion item 75,688,Chennai,2023-10-27
+576,Electronics,Lite Electronics item 76,5587,Mumbai,2024-07-05
+577,Fashion,Classic Fashion item 77,1173,Bengaluru,2023-07-14
+578,Electronics,Classic Electronics item 78,7483,Chennai,2023-12-07
+579,Beauty,Plus Beauty item 79,568,Kolkata,2023-10-19
+580,Books,Pro Books item 80,248,Kolkata,2023-06-14
+581,Toys,Prime Toys item 81,422,Hyderabad,2023-12-17
+582,Fashion,Prime Fashion item 82,839,Delhi,2025-10-10
+583,Beauty,Pro Beauty item 83,337,Delhi,2022-12-03
+584,Beauty,Everyday Beauty item 84,306,Delhi,2024-09-23
+585,Home & Kitchen,Pro Home & Kitchen item 85,596,Mumbai,2024-12-04
+586,Electronics,Lite Electronics item 86,2947,Kolkata,2023-02-03
+587,Grocery,Lite Grocery item 87,142,Kolkata,2023-11-02
+588,Grocery,Pro Grocery item 88,109,Kolkata,2024-11-23
+589,Books,Pro Books item 89,220,Kolkata,2024-11-10
+590,Beauty,Essential Beauty item 90,988,Chennai,2024-01-04
+591,Books,Pro Books item 91,588,Delhi,2023-01-29
+592,Grocery,Essential Grocery item 92,118,Chennai,2023-01-03
+593,Electronics,Lite Electronics item 93,5189,Mumbai,2024-08-08
+594,Sports,Plus Sports item 94,1983,Pune,2023-09-13
+595,Fashion,Everyday Fashion item 95,1929,Bengaluru,2023-02-18
+596,Fashion,Classic Fashion item 96,1436,Mumbai,2024-02-23
+597,Books,Classic Books item 97,214,Ahmedabad,2024-12-16
+598,Home & Kitchen,Lite Home & Kitchen item 98,1066,Kolkata,2024-01-04
+599,Fashion,Plus Fashion item 99,1185,Mumbai,2022-09-19
+600,Fashion,Prime Fashion item 100,1329,Delhi,2025-09-28
+601,Electronics,Lite Electronics item 101,4195,Pune,2023-12-10
+602,Fashion,Lite Fashion item 102,1078,Chennai,2023-05-01
+603,Grocery,Prime Grocery item 103,139,Kolkata,2024-02-11
+604,Fashion,Lite Fashion item 104,1582,Hyderabad,2023-08-04
+605,Home & Kitchen,Classic Home & Kitchen item 105,1135,Delhi,2024-02-27
+606,Beauty,Classic Beauty item 106,523,Kolkata,2022-09-01
+607,Grocery,Pro Grocery item 107,164,Kolkata,2025-10-24
+608,Beauty,Pro Beauty item 108,356,Kolkata,2023-02-16
+609,Electronics,Classic Electronics item 109,12429,Delhi,2025-09-18
+610,Grocery,Essential Grocery item 110,109,Kolkata,2023-12-29
+611,Home & Kitchen,Prime Home & Kitchen item 111,1020,Hyderabad,2024-09-10
+612,Grocery,Prime Grocery item 112,232,Bengaluru,2025-02-26
+613,Beauty,Plus Beauty item 113,374,Bengaluru,2025-04-30
+614,Beauty,Pro Beauty item 114,485,Mumbai,2024-11-10
+615,Grocery,Pro Grocery item 115,303,Delhi,2023-03-06
+616,Fashion,Everyday Fashion item 116,438,Delhi,2024-11-09
+617,Home & Kitchen,Everyday Home & Kitchen item 117,2440,Mumbai,2022-12-07
+618,Grocery,Pro Grocery item 118,361,Mumbai,2023-08-17
+619,Home & Kitchen,Plus Home & Kitchen item 119,958,Mumbai,2025-12-24
+620,Toys,Plus Toys item 120,780,Mumbai,2022-11-28
+621,Sports,Prime Sports item 121,1575,Delhi,2024-05-21
+622,Home & Kitchen,Everyday Home & Kitchen item 122,910,Delhi,2023-06-11
+623,Fashion,Pro Fashion item 123,1021,Delhi,2025-09-03
+624,Grocery,Prime Grocery item 124,234,Delhi,2024-12-10
+625,Fashion,Classic Fashion item 125,676,Hyderabad,2025-04-14
+626,Sports,Lite Sports item 126,655,Mumbai,2024-04-29
+627,Fashion,Classic Fashion item 127,2421,Delhi,2023-04-23
+628,Electronics,Lite Electronics item 128,5775,Kolkata,2023-08-29
+629,Electronics,Prime Electronics item 129,6160,Bengaluru,2022-08-10
+630,Electronics,Essential Electronics item 130,7330,Bengaluru,2024-09-08
+631,Electronics,Prime Electronics item 131,4837,Chennai,2024-03-26
+632,Toys,Prime Toys item 132,654,Ahmedabad,2022-09-11
+633,Electronics,Classic Electronics item 133,5647,Kolkata,2023-10-05
+634,Electronics,Lite Electronics item 134,7743,Chennai,2022-12-09
+635,Electronics,Essential Electronics item 135,9911,Mumbai,2023-10-04
+636,Home & Kitchen,Essential Home & Kitchen item 136,969,Bengaluru,2024-12-17
+637,Grocery,Essential Grocery item 137,496,Delhi,2024-09-05
+638,Sports,Prime Sports item 138,2365,Bengaluru,2023-06-10
+639,Books,Prime Books item 139,344,Mumbai,2023-03-27
+640,Books,Prime Books item 140,192,Chennai,2022-08-04
+641,Fashion,Everyday Fashion item 141,1022,Mumbai,2023-12-30
+642,Electronics,Prime Electronics item 142,4702,Chennai,2023-02-09
+643,Toys,Prime Toys item 143,491,Mumbai,2025-08-05
+644,Electronics,Prime Electronics item 144,5792,Kolkata,2023-12-05
+645,Fashion,Everyday Fashion item 145,1091,Hyderabad,2024-07-12
+646,Grocery,Lite Grocery item 146,197,Mumbai,2024-10-11
+647,Electronics,Lite Electronics item 147,8073,Kolkata,2025-03-01
+648,Electronics,Plus Electronics item 148,11179,Bengaluru,2023-05-10
+649,Electronics,Classic Electronics item 149,3264,Delhi,2025-09-11
+650,Grocery,Classic Grocery item 150,249,Bengaluru,2023-03-08
+651,Home & Kitchen,Lite Home & Kitchen item 151,702,Mumbai,2024-12-24
+652,Fashion,Classic Fashion item 152,1041,Mumbai,2025-12-05
+653,Fashion,Classic Fashion item 153,2047,Kolkata,2024-07-04
+654,Grocery,Plus Grocery item 154,285,Hyderabad,2025-01-30
+655,Fashion,Prime Fashion item 155,1588,Delhi,2024-03-12
+656,Grocery,Lite Grocery item 156,104,Hyderabad,2022-10-25
+657,Beauty,Lite Beauty item 157,152,Mumbai,2025-08-18
+658,Electronics,Prime Electronics item 158,5708,Mumbai,2024-09-22
+659,Electronics,Essential Electronics item 159,5682,Mumbai,2025-06-23
+660,Home & Kitchen,Classic Home & Kitchen item 160,995,Delhi,2024-01-12
+661,Toys,Prime Toys item 161,1079,Delhi,2024-03-05
+662,Beauty,Lite Beauty item 162,404,Delhi,2024-12-15
+663,Fashion,Essential Fashion item 163,2860,Delhi,2025-04-25
+664,Fashion,Plus Fashion item 164,1072,Ahmedabad,2023-08-24
+665,Grocery,Pro Grocery item 165,166,Delhi,2024-11-06
+666,Toys,Everyday Toys item 166,698,Ahmedabad,2024-08-24
+667,Sports,Lite Sports item 167,2361,Delhi,2023-09-18
+668,Electronics,Lite Electronics item 168,6761,Kolkata,2023-02-11
+669,Beauty,Everyday Beauty item 169,389,Mumbai,2024-01-12
+670,Grocery,Lite Grocery item 170,226,Kolkata,2023-08-19
+671,Toys,Everyday Toys item 171,1185,Mumbai,2025-06-29
+672,Electronics,Everyday Electronics item 172,11110,Chennai,2025-11-27
+673,Books,Pro Books item 173,202,Ahmedabad,2025-02-10
+674,Home & Kitchen,Pro Home & Kitchen item 174,1216,Bengaluru,2025-08-18
+675,Home & Kitchen,Plus Home & Kitchen item 175,796,Chennai,2024-10-16
+676,Grocery,Essential Grocery item 176,235,Hyderabad,2024-07-22
+677,Electronics,Everyday Electronics item 177,8513,Bengaluru,2023-06-03
+678,Home & Kitchen,Classic Home & Kitchen item 178,1517,Hyderabad,2022-09-14
+679,Sports,Classic Sports item 179,785,Kolkata,2024-07-21
+680,Fashion,Plus Fashion item 180,1064,Delhi,2022-10-26
+681,Fashion,Pro Fashion item 181,1105,Mumbai,2025-07-17
+682,Electronics,Classic Electronics item 182,14756,Bengaluru,2023-05-22
+683,Fashion,Lite Fashion item 183,866,Delhi,2025-02-01
+684,Electronics,Plus Electronics item 184,10168,Kolkata,2023-04-18
+685,Fashion,Classic Fashion item 185,1003,Mumbai,2023-08-18
+686,Grocery,Everyday Grocery item 186,146,Pune,2025-06-19
+687,Sports,Classic Sports item 187,1475,Delhi,2022-11-04
+688,Home & Kitchen,Everyday Home & Kitchen item 188,1215,Hyderabad,2025-11-20
+689,Electronics,Essential Electronics item 189,5483,Bengaluru,2023-05-25
+690,Home & Kitchen,Classic Home & Kitchen item 190,3464,Delhi,2023-05-06
+691,Fashion,Essential Fashion item 191,647,Chennai,2025-09-28
+692,Electronics,Pro Electronics item 192,7826,Kolkata,2024-02-18
+693,Grocery,Everyday Grocery item 193,317,Chennai,2022-11-16
+694,Home & Kitchen,Pro Home & Kitchen item 194,1119,Bengaluru,2023-10-06
+695,Books,Lite Books item 195,292,Chennai,2024-01-21
+696,Toys,Lite Toys item 196,1467,Mumbai,2024-07-09
+697,Beauty,Pro Beauty item 197,329,Mumbai,2025-11-05
+698,Home & Kitchen,Classic Home & Kitchen item 198,1362,Mumbai,2025-05-07
+699,Fashion,Plus Fashion item 199,1259,Hyderabad,2022-10-30
+700,Books,Everyday Books item 200,280,Delhi,2023-12-20
+701,Home & Kitchen,Pro Home & Kitchen item 201,1318,Ahmedabad,2025-01-13
+702,Fashion,Classic Fashion item 202,1228,Ahmedabad,2022-09-23
+703,Home & Kitchen,Essential Home & Kitchen item 203,1531,Bengaluru,2025-03-25
+704,Books,Classic Books item 204,539,Kolkata,2023-09-01
+705,Home & Kitchen,Classic Home & Kitchen item 205,2228,Chennai,2023-02-12
+706,Home & Kitchen,Prime Home & Kitchen item 206,768,Mumbai,2023-04-30
+707,Fashion,Lite Fashion item 207,873,Pune,2023-04-06
+708,Toys,Everyday Toys item 208,290,Mumbai,2023-07-17
+709,Electronics,Classic Electronics item 209,5889,Mumbai,2025-06-18
+710,Home & Kitchen,Pro Home & Kitchen item 210,1091,Kolkata,2023-07-05
+711,Fashion,Essential Fashion item 211,1847,Delhi,2025-01-17
+712,Home & Kitchen,Lite Home & Kitchen item 212,1330,Delhi,2024-12-21
+713,Fashion,Prime Fashion item 213,1070,Chennai,2024-12-30
+714,Electronics,Pro Electronics item 214,9237,Delhi,2024-02-22
+715,Beauty,Classic Beauty item 215,563,Pune,2025-08-05
+716,Sports,Everyday Sports item 216,1634,Bengaluru,2022-09-24
+717,Toys,Essential Toys item 217,521,Delhi,2024-10-23
+718,Electronics,Everyday Electronics item 218,4168,Delhi,2024-07-05
+719,Electronics,Plus Electronics item 219,7019,Hyderabad,2023-01-19
+720,Books,Plus Books item 220,325,Hyderabad,2025-10-04
+721,Fashion,Plus Fashion item 221,936,Delhi,2025-04-20
+722,Grocery,Classic Grocery item 222,202,Mumbai,2023-10-15
+723,Electronics,Essential Electronics item 223,7538,Hyderabad,2022-11-24
+724,Home & Kitchen,Lite Home & Kitchen item 224,1018,Kolkata,2024-11-15
+725,Grocery,Plus Grocery item 225,212,Delhi,2024-01-01
+726,Beauty,Prime Beauty item 226,404,Bengaluru,2023-09-06
+727,Fashion,Plus Fashion item 227,866,Chennai,2025-07-01
+728,Grocery,Pro Grocery item 228,328,Kolkata,2022-11-08
+729,Grocery,Lite Grocery item 229,300,Ahmedabad,2025-09-12
+730,Grocery,Prime Grocery item 230,192,Pune,2024-03-22
+731,Electronics,Pro Electronics item 231,6001,Mumbai,2025-03-27
+732,Fashion,Lite Fashion item 232,1359,Mumbai,2025-08-24
+733,Fashion,Pro Fashion item 233,806,Mumbai,2025-01-02
+734,Home & Kitchen,Essential Home & Kitchen item 234,1829,Ahmedabad,2025-07-22
+735,Electronics,Classic Electronics item 235,4182,Delhi,2024-07-18
+736,Electronics,Everyday Electronics item 236,6105,Chennai,2024-01-26
+737,Fashion,Lite Fashion item 237,734,Hyderabad,2023-03-31
+738,Electronics,Pro Electronics item 238,7246,Delhi,2025-05-29
+739,Grocery,Essential Grocery item 239,174,Mumbai,2022-11-01
+740,Home & Kitchen,Prime Home & Kitchen item 240,1047,Delhi,2025-07-26
+741,Electronics,Pro Electronics item 241,4590,Delhi,2023-01-03
+742,Electronics,Pro Electronics item 242,4137,Delhi,2022-09-11
+743,Grocery,Plus Grocery item 243,410,Delhi,2025-09-13
+744,Electronics,Essential Electronics item 244,5264,Delhi,2024-10-03
+745,Electronics,Lite Electronics item 245,4849,Pune,2023-06-24
+746,Grocery,Pro Grocery item 246,299,Bengaluru,2022-11-11
+747,Electronics,Everyday Electronics item 247,11186,Bengaluru,2023-08-12
+748,Beauty,Classic Beauty item 248,394,Delhi,2023-10-17
+749,Grocery,Lite Grocery item 249,177,Pune,2025-05-04
+750,Beauty,Prime Beauty item 250,576,Chennai,2025-07-10
